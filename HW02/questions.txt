@@ -1,0 +1,7 @@
+do I use log base 10? ------> use natural log
+does shuffle = True create random permutations?
+What is 1/N
+------> calculate manually the OLS
+
+Do I compare oob prediction with training data for MSE and R2?
+Is there two null model MSE? Training and Test? The two values are almost the same.

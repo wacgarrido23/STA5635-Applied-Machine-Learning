@@ -1,0 +1,6 @@
+does w^Tx = x??
+does using the exact same transformation from the training set mean that the test set won't necessarily
+have mean 0 and std 1?
+Is the lambda included in sigma? Or is it only added after the average?
+How to calculate misclassification error?
+is it normal to have my training error zero?

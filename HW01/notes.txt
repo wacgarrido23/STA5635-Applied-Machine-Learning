@@ -1,0 +1,5 @@
+Questions:
+- is the test set valid.data??
+- is number of trees always 12? ------> all one decision tree
+- loaded the data as string -------> x should be a number, but y is okay to be a string
+- is the misclassification error 1 - score in python?
